@@ -59,3 +59,7 @@
 <hr />
 
 ## 11. <a name="supplemental">Supplemental Resources</a>
+
+* *[Cisco Cables and Connectors (Official PDF)](https://www.cisco.com/c/en/us/td/docs/switches/lan/cisco_ie2000/hardware/installation/guide/ie2000_hig/HIGCABLE.pdf)*
+* *[Cisco Nexus 6000 Switch Line Cable and Port Specifications (Official PDF)](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus6000/hw/installation/guide/nexus_6000_hig/portcabl.pdf)*
+* *[Juniper Optical and Electrical Cables (Official Page)](https://www.juniper.net/us/en/products/pluggable-optics/optical-and-electrical-cables.html)*

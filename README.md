@@ -20,6 +20,10 @@
 
 ## 1. <a name="explained">Network Cables Briefly Explained</a>
 
+Network engineers and technicians are constantly connecting devices and modifying those connections, which means that knowledge of relevant digital communications cables is prerequisite. Whether for such everyday tasks as setting up SOHO (Small Office Home Office) networks or such ambitious projects as implementing high-level, segmented enterprise networks, familiarity with network cables is essential for informed decision making on data facilitation. Getting this right is the difference between seamless connections with optimal data transfer rates, being 'just good enough', or even not having a working network at all. Network cables are used by amateurs and professionals alike to construct the backbones of wired/cabled network infrastructures. In short: they need to know this.
+
+Network cabling has evolved over time, from coaxials (which are still widely in use today) to high-speed Internet's fiber optic cables. However, cabled LANs (and WANs) still rely heavily on copper twisted pair 'Category' (differing based on device/system performance requirements and electromagnetic interference reduction needs) cables for transmitting *Ethernet* signals. Ethernet is more than just a standard for cabling, but a protocol: it defines data transmissions between cabled network devices (such as those on LANs and WANs). Ethernet cables utilize the aforementioned twisted copper pairs to allow point-to-point, LAN, and WAN data transfers to happen.
+
 <hr />
 
 ## 2. <a name="types">Types of Cables</a>
